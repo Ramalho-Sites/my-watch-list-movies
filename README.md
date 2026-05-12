@@ -4,7 +4,7 @@ Um aplicativo web focado em organização pessoal, criado para gerenciar e acomp
 
 ![Demo do Projeto](readme/tela-inicial.png)
 ![Demo do Projeto](readme/ex-ler-mais.png)
-### 🔗 Acesse o site: [Clique aqui para gerenciar sua lista!](https://ramalho-sites.github.io/Davi-ListMovie/)
+### 🔗 Acesse o site: [Clique aqui para gerenciar sua lista!](https://vibe-coding-davi.github.io/Davi-ListMovie/)
 
 ---
 
