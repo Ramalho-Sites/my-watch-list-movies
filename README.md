@@ -1,6 +1,6 @@
 # 🎬 Davi-ListMovie: Minha Lista Pessoal de Filmes
 
-Um aplicativo web focado em organização pessoal, criado para gerenciar e acompanhar os filmes que o usuário deseja assistir. Este projeto é uma excelente demonstração de **Manipulação de DOM** e **Persistência de Dados Local** com JavaScript.
+Um aplicativo web focado em organização pessoal, criado para gerenciar e acompanhar os filmes que o usuário deseja assistir. Este projeto é uma excelente demonstração de **Manipulação de DOM** e **Persistência de Dados Local** com JavaScript. 
 
 ![Demo do Projeto](readme/tela-inicial.png)
 ![Demo do Projeto](readme/ex-ler-mais.png)
